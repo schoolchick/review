@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773503915714,
+      "tag": "0000_outgoing_chat",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1773504061116,
+      "tag": "0001_long_wither",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1773507040576,
+      "tag": "0002_flashy_veda",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1773545848828,
+      "tag": "0003_cold_scarlet_witch",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1773645404561,
+      "tag": "0004_mushy_preak",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1773765273430,
+      "tag": "0005_wonderful_omega_flight",
+      "breakpoints": true
+    }
+  ]
+}
