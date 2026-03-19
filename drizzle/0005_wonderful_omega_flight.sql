@@ -1,0 +1,1 @@
+ALTER TABLE `reviews` ADD `helpfulCount` int DEFAULT 0;
